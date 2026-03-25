@@ -1,0 +1,1146 @@
+{
+  "entity_type": "playlist_schema",
+  "id": "615c9a43-772d-499c-abff-3b1785282110",
+  "name": "Welcome to jig.jp",
+  "playlist_clips": [
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそジグジェイピー",
+        "play_count": 3,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "2da27dbd-492a-464e-933c-db487d986a50",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/2da27dbd-492a-464e-933c-db487d986a50.mp3",
+        "image_url": "image/image_2da27dbd-492a-464e-933c-db487d986a50.jpeg",
+        "image_large_url": "image_large/image_large_2da27dbd-492a-464e-933c-db487d986a50.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Shimmering J‑idol pop with female vocals, bright synth arps and tight rhythm guitar; verses feel bouncy and cute, pre-chorus lifts with rising chords, and the hook explodes in layered harmonies and crowd-call ad‑libs. Short synth drop after the second chorus, then a final, key‑lifted refrain for a sparkling finish., female vocals",
+          "prompt": "[Verse 1]\\n改札出たら　胸がはずむ\\nポスターの中　笑ってる私\\n昨日の不安は　ロッカーの中\\n鍵をかけたら　さあ行こう\\n\\n[Pre-Chorus]\\n深呼吸ひとつで　景色が変わる\\nあなたがくれた　勇気の合図\\n「大丈夫」だって　言えたらきっと\\n未来は　もっと近い\\n\\n[Chorus]\\nようこそジグジェイピー\\nここから始まるストーリー\\n手を伸ばして　つながるたび\\n世界が少し　優しくなる\\nようこそジグジェイピー\\n名前を呼ぶその声で\\n迷子だった　昨日の私\\n光るステージに　変えてみせる (hey!)\\n\\n[Verse 2]\\n通い慣れた　あのサイトにも\\n新しい風　吹いてる気がした\\nひとつひとつの　クリックの先で\\n知らない誰かと　笑い合う\\n\\n[Pre-Chorus]\\n小さな画面に　映る言葉が\\n背中をそっと　押してくれるの\\n「また来るね」って　打ち込むたび\\n少し　強くなれる\\n\\n[Chorus]\\nようこそジグジェイピー\\nありのまま話していいよ\\n失敗だって　宝物に\\n変えてくれるよ　ここにいれば\\nようこそジグジェイピー\\nひとりじゃ届かなかった夢\\nあなたとなら　重ねられる\\nカラフルな今日に　アップデート (ooh yeah)\\n\\n[Bridge]\\n泣きそうな夜も　閉じたカーテンも\\nログインひとつで　朝に変わる\\n「そばにいるよ」と　聞こえた気がして\\nまた　前を向ける\\n\\n[Chorus]\\nようこそジグジェイピー\\nここから始まるストーリー\\n手を伸ばして　つながるたび\\n世界が少し　優しくなる\\nようこそジグジェイピー\\n名前を呼ぶその声で\\n迷子だった　昨日の私\\n光るステージに　変えてみせる (la la)\\nようこそジグジェイピー",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,japanese idle song, female vocals ",
+          "type": "gen",
+          "duration": 217.96,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:24:23.539Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, idol pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 0
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそジグジェイピー",
+        "play_count": 4,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "82a027e6-d6be-44c8-be58-d2047f92868d",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/82a027e6-d6be-44c8-be58-d2047f92868d.mp3",
+        "image_url": "image/image_82a027e6-d6be-44c8-be58-d2047f92868d.jpeg",
+        "image_large_url": "image_large/image_large_82a027e6-d6be-44c8-be58-d2047f92868d.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Shimmering J‑idol pop with female vocals, bright synth arps and tight rhythm guitar; verses feel bouncy and cute, pre-chorus lifts with rising chords, and the hook explodes in layered harmonies and crowd-call ad‑libs. Short synth drop after the second chorus, then a final, key‑lifted refrain for a sparkling finish., female vocals",
+          "prompt": "[Verse 1]\\n改札出たら　胸がはずむ\\nポスターの中　笑ってる私\\n昨日の不安は　ロッカーの中\\n鍵をかけたら　さあ行こう\\n\\n[Pre-Chorus]\\n深呼吸ひとつで　景色が変わる\\nあなたがくれた　勇気の合図\\n「大丈夫」だって　言えたらきっと\\n未来は　もっと近い\\n\\n[Chorus]\\nようこそジグジェイピー\\nここから始まるストーリー\\n手を伸ばして　つながるたび\\n世界が少し　優しくなる\\nようこそジグジェイピー\\n名前を呼ぶその声で\\n迷子だった　昨日の私\\n光るステージに　変えてみせる (hey!)\\n\\n[Verse 2]\\n通い慣れた　あのサイトにも\\n新しい風　吹いてる気がした\\nひとつひとつの　クリックの先で\\n知らない誰かと　笑い合う\\n\\n[Pre-Chorus]\\n小さな画面に　映る言葉が\\n背中をそっと　押してくれるの\\n「また来るね」って　打ち込むたび\\n少し　強くなれる\\n\\n[Chorus]\\nようこそジグジェイピー\\nありのまま話していいよ\\n失敗だって　宝物に\\n変えてくれるよ　ここにいれば\\nようこそジグジェイピー\\nひとりじゃ届かなかった夢\\nあなたとなら　重ねられる\\nカラフルな今日に　アップデート (ooh yeah)\\n\\n[Bridge]\\n泣きそうな夜も　閉じたカーテンも\\nログインひとつで　朝に変わる\\n「そばにいるよ」と　聞こえた気がして\\nまた　前を向ける\\n\\n[Chorus]\\nようこそジグジェイピー\\nここから始まるストーリー\\n手を伸ばして　つながるたび\\n世界が少し　優しくなる\\nようこそジグジェイピー\\n名前を呼ぶその声で\\n迷子だった　昨日の私\\n光るステージに　変えてみせる (la la)\\nようこそジグジェイピー",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,japanese idle song, female vocals ",
+          "type": "gen",
+          "duration": 204.88,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:24:23.539Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, idol pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 1
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそジグジェイピー",
+        "play_count": 4,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "f5ba963b-8885-4269-a77e-62875b5d8ae7",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/f5ba963b-8885-4269-a77e-62875b5d8ae7.mp3",
+        "image_url": "image/image_f5ba963b-8885-4269-a77e-62875b5d8ae7.jpeg",
+        "image_large_url": "image_large/image_large_f5ba963b-8885-4269-a77e-62875b5d8ae7.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Slow, hypnotic techno groove at 118 BPM with deep pulsing kick, sparse metallic percussion, and warm detuned pads. Male vocals, almost spoken in the verses with a calm, intimate tone; hook opens into a wider, chant-like melody with filtered delays. Gradual build through each section using subtle risers, low bass swells, and glitchy ear-candy, then a late drop into a stripped-down final chorus for a cool afterglow., slow, techno",
+          "prompt": "[Verse 1]\\nまぶたの裏に　青いログイン\\nひらくタブには　まだ見ぬ世界\\nクリックひとつで　部屋の温度が変わる\\n誰かの一日が　ここから始まる\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n指先ひとつで　君に寄りそう場所\\n迷子のままで　アクセスすればいい\\nここにいるよ　君のすぐそばで\\n\\n[Verse 2]\\n更新のたびに　増えていく声\\n小さな「困った」が　光に変わる\\n履歴の隙間　こぼれたため息さえ\\n丁寧になぞって　味方にしていく\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n画面の向こうで　待ち続けてる手\\nひとりじゃないと　そっと気づくために\\nここにいるよ　君のすぐそばで\\n\\n[Bridge]\\n深夜二時でも　早朝五時でも\\n「今」が届けば　すぐ返事をする\\n遠いようでいて　距離はゼロになる\\n名前より先に　心を覚える\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n指先ひとつで　君に寄りそう場所\\n迷っていいから　何度だって来て\\nここにいるよ　君のすぐそばで (おいで)",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,slow techno",
+          "type": "gen",
+          "duration": 201.12,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:48.305Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 2
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそジグジェイピー",
+        "play_count": 3,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "ccab7e1c-787a-49f8-a812-bf7425c0827d",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/ccab7e1c-787a-49f8-a812-bf7425c0827d.mp3",
+        "image_url": "image/image_ccab7e1c-787a-49f8-a812-bf7425c0827d.jpeg",
+        "image_large_url": "image_large/image_large_ccab7e1c-787a-49f8-a812-bf7425c0827d.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Slow, hypnotic techno groove at 118 BPM with deep pulsing kick, sparse metallic percussion, and warm detuned pads. Male vocals, almost spoken in the verses with a calm, intimate tone; hook opens into a wider, chant-like melody with filtered delays. Gradual build through each section using subtle risers, low bass swells, and glitchy ear-candy, then a late drop into a stripped-down final chorus for a cool afterglow., slow, techno",
+          "prompt": "[Verse 1]\\nまぶたの裏に　青いログイン\\nひらくタブには　まだ見ぬ世界\\nクリックひとつで　部屋の温度が変わる\\n誰かの一日が　ここから始まる\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n指先ひとつで　君に寄りそう場所\\n迷子のままで　アクセスすればいい\\nここにいるよ　君のすぐそばで\\n\\n[Verse 2]\\n更新のたびに　増えていく声\\n小さな「困った」が　光に変わる\\n履歴の隙間　こぼれたため息さえ\\n丁寧になぞって　味方にしていく\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n画面の向こうで　待ち続けてる手\\nひとりじゃないと　そっと気づくために\\nここにいるよ　君のすぐそばで\\n\\n[Bridge]\\n深夜二時でも　早朝五時でも\\n「今」が届けば　すぐ返事をする\\n遠いようでいて　距離はゼロになる\\n名前より先に　心を覚える\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n指先ひとつで　君に寄りそう場所\\n迷っていいから　何度だって来て\\nここにいるよ　君のすぐそばで (おいで)",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,slow techno",
+          "type": "gen",
+          "duration": 202.24,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:48.305Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 3
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ジグジェイピーへようこそ",
+        "play_count": 2,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "8a7a6cdb-4995-46fa-befb-519d60a2e48d",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/8a7a6cdb-4995-46fa-befb-519d60a2e48d.mp3",
+        "image_url": "image/image_8a7a6cdb-4995-46fa-befb-519d60a2e48d.jpeg",
+        "image_large_url": "image_large/image_large_8a7a6cdb-4995-46fa-befb-519d60a2e48d.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Dark Arabic techno groove with male vocals; pulsing sub bass and detuned lead synth weaving Middle Eastern scales over a four-on-the-floor kick. Verses ride a tight, hypnotic pocket with filtered percussion and subtle vocal delays. Chorus widens with layered chants, metallic hits, and a sharp riser into a pounding drop, then strips back to a minimal beat for the outro., techno",
+          "prompt": "[Verse 1]\\nようこそ　ジグジェイピーへ\\nログイン画面　光る午前二時\\n眠れないまま　タブを開いて\\n一番近い　君だけのツール\\n\\nスクロール一つで　景色が変わる\\nクリック一つで　未来が動き出す\\n孤独だったコードも　今は騒ぐ\\n画面の向こう　誰かが待ってる\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ (hey!)\\nここが君のアップデート\\n迷いごと　全部アップロード\\n新しい日々を　ダウンロードして\\n\\nようこそ　ジグジェイピーへ (woo)\\n世界より近いインターフェース\\n指先で選ぶ　君のペース\\n心のバグまで　ここで直せる\\n\\n[Verse 2]\\nフラグ立てた夢　ずっと放置\\n締切だけが　赤くまた点滅\\nだけどこの窓　そっとひらけば\\n未読だらけの　可能性がある\\n\\n検索窓に　君の弱さ打ち込んで\\n候補の中に　希望が混じる\\nエラーまみれの　昨日のログも\\n学習データに　書き換えていける\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ (oh yeah)\\nここが君のアップデート\\n迷いごと　全部アップロード\\n新しい日々を　ダウンロードして\\n\\nようこそ　ジグジェイピーへ (hey!)\\n世界より近いインターフェース\\n指先で選ぶ　君のペース\\n心のバグまで　ここで直せる\\n\\n[Bridge]\\n深夜二時　三時　四時\\nリロードするたび　増える味方\\n「ひとりじゃない」と　小さくつぶやく\\n誰にも見えない　革命のスタート\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\nここが君のアップデート\\n迷いごと　全部アップロード\\n新しい日々を　ダウンロードして\\n\\nようこそ　ジグジェイピーへ (la la)\\n世界より近いインターフェース\\nログアウトしない　この今だけは\\n君の未来だけ　強く映してる",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,arbic techno",
+          "type": "gen",
+          "duration": 239.96,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:40.008Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, electronic, world music",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 4
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ジグジェイピーへようこそ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "b41035af-f855-4254-9e0d-5ddcbe1dbeac",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/b41035af-f855-4254-9e0d-5ddcbe1dbeac.mp3",
+        "image_url": "image/image_b41035af-f855-4254-9e0d-5ddcbe1dbeac.jpeg",
+        "image_large_url": "image_large/image_large_b41035af-f855-4254-9e0d-5ddcbe1dbeac.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Dark Arabic techno groove with male vocals; pulsing sub bass and detuned lead synth weaving Middle Eastern scales over a four-on-the-floor kick. Verses ride a tight, hypnotic pocket with filtered percussion and subtle vocal delays. Chorus widens with layered chants, metallic hits, and a sharp riser into a pounding drop, then strips back to a minimal beat for the outro., techno",
+          "prompt": "[Verse 1]\\nようこそ　ジグジェイピーへ\\nログイン画面　光る午前二時\\n眠れないまま　タブを開いて\\n一番近い　君だけのツール\\n\\nスクロール一つで　景色が変わる\\nクリック一つで　未来が動き出す\\n孤独だったコードも　今は騒ぐ\\n画面の向こう　誰かが待ってる\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ (hey!)\\nここが君のアップデート\\n迷いごと　全部アップロード\\n新しい日々を　ダウンロードして\\n\\nようこそ　ジグジェイピーへ (woo)\\n世界より近いインターフェース\\n指先で選ぶ　君のペース\\n心のバグまで　ここで直せる\\n\\n[Verse 2]\\nフラグ立てた夢　ずっと放置\\n締切だけが　赤くまた点滅\\nだけどこの窓　そっとひらけば\\n未読だらけの　可能性がある\\n\\n検索窓に　君の弱さ打ち込んで\\n候補の中に　希望が混じる\\nエラーまみれの　昨日のログも\\n学習データに　書き換えていける\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ (oh yeah)\\nここが君のアップデート\\n迷いごと　全部アップロード\\n新しい日々を　ダウンロードして\\n\\nようこそ　ジグジェイピーへ (hey!)\\n世界より近いインターフェース\\n指先で選ぶ　君のペース\\n心のバグまで　ここで直せる\\n\\n[Bridge]\\n深夜二時　三時　四時\\nリロードするたび　増える味方\\n「ひとりじゃない」と　小さくつぶやく\\n誰にも見えない　革命のスタート\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\nここが君のアップデート\\n迷いごと　全部アップロード\\n新しい日々を　ダウンロードして\\n\\nようこそ　ジグジェイピーへ (la la)\\n世界より近いインターフェース\\nログアウトしない　この今だけは\\n君の未来だけ　強く映してる",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,arbic techno",
+          "type": "gen",
+          "duration": 197.28,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:40.008Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno, electronic, world music",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 5
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ジグジェイピーへようこそ",
+        "play_count": 2,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "b61f6481-fb63-4c33-b5ef-5ddeb1a0fbb2",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/b61f6481-fb63-4c33-b5ef-5ddeb1a0fbb2.mp3",
+        "image_url": "image/image_b61f6481-fb63-4c33-b5ef-5ddeb1a0fbb2.jpeg",
+        "image_large_url": "image_large/image_large_b61f6481-fb63-4c33-b5ef-5ddeb1a0fbb2.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "pop, Shiny K-pop track, mid-tempo groove with bright synths and tight drums; verses stay sleek with plucky keys and subtle bass, pre-chorus lifts using airy pads and rising toms, chorus explodes with stacked female vocals, chopped vocal FX, and glittery arps; bridge strips to clap pulse and reverb-soaked lead for a final high-energy hook., k-pop",
+          "prompt": "[Verse 1]\\n扉の前で　一秒だけ深呼吸\\n光るロゴに　映るちいさな決意\\n膨れたフォルダ　朝まで走るアップデート\\nここからきっと　物語は動き出す\\n\\n[Pre-Chorus]\\n迷った履歴も　消さないでいい\\n傷だらけの画面だって　君のログ\\nひとつひとつ　指でなぞれば\\n未来がポップアップする\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n君の一番近くで　味方になるソフトウェア\\nクリックひとつで　世界が軽くなる\\n悩みをドラッグして　ここにドロップして\\n(hey)　全部抱きしめるから\\n\\n[Verse 2]\\n深夜二時の　青い明かりのルーム\\nため息混じり　止まったカーソルの先\\n「もう無理かも」って　こぼれたメッセージさえ\\nここに届けば　すぐツールに変わる\\n\\n[Pre-Chorus]\\n君が隠した　小さなバグも\\n笑いながら　一緒に直していこう\\n更新ボタン　押すそのたびに\\n昨日より優しい画面\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n君の一番近くで　味方になるソフトウェア\\nクリックひとつで　世界が軽くなる\\n涙をドラッグして　ここにドロップして\\n(oh)　全部抱きしめるから\\n\\n[Bridge]\\n忘れたい夜も\\n忘れたくない夢も\\nここに保存していいよ\\n上書きなんてしない\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n君の一番近くで　味方になるソフトウェア\\nクリックひとつで　世界が軽くなる\\n不安をドラッグして　ここにドロップして\\n(yeah)　君のそばにいるから",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,k-pop",
+          "type": "gen",
+          "duration": 164.44,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:30.449Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "pop, k-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 6
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ジグジェイピーへようこそ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "4c5f2564-4ff7-491d-b497-86e0a9b20782",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/4c5f2564-4ff7-491d-b497-86e0a9b20782.mp3",
+        "image_url": "image/image_4c5f2564-4ff7-491d-b497-86e0a9b20782.jpeg",
+        "image_large_url": "image_large/image_large_4c5f2564-4ff7-491d-b497-86e0a9b20782.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "pop, Shiny K-pop track, mid-tempo groove with bright synths and tight drums; verses stay sleek with plucky keys and subtle bass, pre-chorus lifts using airy pads and rising toms, chorus explodes with stacked female vocals, chopped vocal FX, and glittery arps; bridge strips to clap pulse and reverb-soaked lead for a final high-energy hook., k-pop",
+          "prompt": "[Verse 1]\\n扉の前で　一秒だけ深呼吸\\n光るロゴに　映るちいさな決意\\n膨れたフォルダ　朝まで走るアップデート\\nここからきっと　物語は動き出す\\n\\n[Pre-Chorus]\\n迷った履歴も　消さないでいい\\n傷だらけの画面だって　君のログ\\nひとつひとつ　指でなぞれば\\n未来がポップアップする\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n君の一番近くで　味方になるソフトウェア\\nクリックひとつで　世界が軽くなる\\n悩みをドラッグして　ここにドロップして\\n(hey)　全部抱きしめるから\\n\\n[Verse 2]\\n深夜二時の　青い明かりのルーム\\nため息混じり　止まったカーソルの先\\n「もう無理かも」って　こぼれたメッセージさえ\\nここに届けば　すぐツールに変わる\\n\\n[Pre-Chorus]\\n君が隠した　小さなバグも\\n笑いながら　一緒に直していこう\\n更新ボタン　押すそのたびに\\n昨日より優しい画面\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n君の一番近くで　味方になるソフトウェア\\nクリックひとつで　世界が軽くなる\\n涙をドラッグして　ここにドロップして\\n(oh)　全部抱きしめるから\\n\\n[Bridge]\\n忘れたい夜も\\n忘れたくない夢も\\nここに保存していいよ\\n上書きなんてしない\\n\\n[Chorus]\\nようこそ　ジグジェイピーへ\\n君の一番近くで　味方になるソフトウェア\\nクリックひとつで　世界が軽くなる\\n不安をドラッグして　ここにドロップして\\n(yeah)　君のそばにいるから",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,k-pop",
+          "type": "gen",
+          "duration": 172.04,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:30.449Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "pop, k-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 7
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそ ジグジェイピー",
+        "play_count": 2,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "68575847-cf43-4df7-abdc-8384afb4c6e6",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/68575847-cf43-4df7-abdc-8384afb4c6e6.mp3",
+        "image_url": "image/image_68575847-cf43-4df7-abdc-8384afb4c6e6.jpeg",
+        "image_large_url": "image_large/image_large_68575847-cf43-4df7-abdc-8384afb4c6e6.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Sharp, hypnotic Japanese techno bed at 132 BPM, metallic percussion and pulsing synth bass. Verse sits on a minimal groove with filtered stabs; chorus blooms with bright arps, wide pads, and a rising noise sweep. Robotic male vocals, tight delays and stutters on key phrases, hook slightly pitch-shifted for a cyber feel., techno",
+          "prompt": "[Verse 1]\\n赤く点滅する\\n入口のランプ\\nカードをかざせば\\n世界がログインする\\n\\n静かな廊下を\\nデータの風が吹く\\nひとりひとりの声\\n光の粒になってく\\n\\n[Chorus]\\nようこそ ジグジェイピーへ\\n君の近くで 震えるソフト\\n指先ひとつで 変わる毎日\\nようこそ ジグジェイピーへ\\n更新されてく きょうのきみも\\nここから始まる (さあ行こう)\\n\\n[Verse 2]\\nアイコンが揺れる\\n朝のモニター\\n未読のメッセージ\\n未来からの合図\\n\\nバグだらけの昨日\\nリセットしなくていい\\nそのままの履歴で\\n次のドアがひらく\\n\\n[Chorus]\\nようこそ ジグジェイピーへ\\n君の近くで 震えるソフト\\n指先ひとつで 変わる毎日\\nようこそ ジグジェイピーへ\\n更新されてく きょうのきみも\\nここから始まる (もう一歩)\\n\\n[Bridge]\\n遠回りしたログインID\\n消せないパスも抱きしめたまま\\n「ようこそ」と出た小さな画面が\\n胸の真ん中 光らせている\\n\\n[Chorus]\\nようこそ ジグジェイピーへ\\n君の近くで 震えるソフト\\n指先ひとつで 変わる毎日\\nようこそ ジグジェイピーへ\\n世界のどこでも 君のそばまで\\nここからつながる (ジグジェイピー)",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,japanese techno",
+          "type": "gen",
+          "duration": 244.88,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:14.460Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 8
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそ ジグジェイピー",
+        "play_count": 2,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "bd26a163-a441-424b-b5bf-dd2c756db75c",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/bd26a163-a441-424b-b5bf-dd2c756db75c.mp3",
+        "image_url": "image/image_bd26a163-a441-424b-b5bf-dd2c756db75c.jpeg",
+        "image_large_url": "image_large/image_large_bd26a163-a441-424b-b5bf-dd2c756db75c.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Sharp, hypnotic Japanese techno bed at 132 BPM, metallic percussion and pulsing synth bass. Verse sits on a minimal groove with filtered stabs; chorus blooms with bright arps, wide pads, and a rising noise sweep. Robotic male vocals, tight delays and stutters on key phrases, hook slightly pitch-shifted for a cyber feel., techno",
+          "prompt": "[Verse 1]\\n赤く点滅する\\n入口のランプ\\nカードをかざせば\\n世界がログインする\\n\\n静かな廊下を\\nデータの風が吹く\\nひとりひとりの声\\n光の粒になってく\\n\\n[Chorus]\\nようこそ ジグジェイピーへ\\n君の近くで 震えるソフト\\n指先ひとつで 変わる毎日\\nようこそ ジグジェイピーへ\\n更新されてく きょうのきみも\\nここから始まる (さあ行こう)\\n\\n[Verse 2]\\nアイコンが揺れる\\n朝のモニター\\n未読のメッセージ\\n未来からの合図\\n\\nバグだらけの昨日\\nリセットしなくていい\\nそのままの履歴で\\n次のドアがひらく\\n\\n[Chorus]\\nようこそ ジグジェイピーへ\\n君の近くで 震えるソフト\\n指先ひとつで 変わる毎日\\nようこそ ジグジェイピーへ\\n更新されてく きょうのきみも\\nここから始まる (もう一歩)\\n\\n[Bridge]\\n遠回りしたログインID\\n消せないパスも抱きしめたまま\\n「ようこそ」と出た小さな画面が\\n胸の真ん中 光らせている\\n\\n[Chorus]\\nようこそ ジグジェイピーへ\\n君の近くで 震えるソフト\\n指先ひとつで 変わる毎日\\nようこそ ジグジェイピーへ\\n世界のどこでも 君のそばまで\\nここからつながる (ジグジェイピー)",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ,japanese techno",
+          "type": "gen",
+          "duration": 250.32,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:23:14.459Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "techno",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 9
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそジグジェイピー",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "ed510af7-bd1c-4d2c-9235-7a249640cc3a",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/ed510af7-bd1c-4d2c-9235-7a249640cc3a.mp3",
+        "image_url": "image/image_ed510af7-bd1c-4d2c-9235-7a249640cc3a.jpeg",
+        "image_large_url": "image_large/image_large_ed510af7-bd1c-4d2c-9235-7a249640cc3a.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Bouncy J-pop opener with bright synth arps, tight drum groove, and playful male vocals. First verse stays light and clipped; chorus widens with stacked harmonies and a subtly side-chained pad. Short bridge strips to claps and bass before a final hooky chorus tag.",
+          "prompt": "[Verse 1]\\n改札こえて　今日もログイン\\nポケットの中　小さな宇宙\\nタップひとつで　世界が近づく\\n名前を呼ぶように　ひらく画面\\n\\n[Chorus]\\nようこそ ジグジェイピー\\nいちばんそばで　動く味方\\n退屈なんて　アップデートして\\n君だけの今　ひらいていこう\\nようこそ ジグジェイピー\\n悩みごとさえ　データになる\\nここから始まる　新しい日常\\n「ただいま」って言えるソフトへ\\n\\n[Verse 2]\\n迷子のままの　フォルダの夢も\\nひとつずつほら　並び変えてく\\nため息さえも　ヒントに変えて\\n欲しかった答え　すぐ届くよ\\n\\n[Bridge]\\n遠く感じてた　未来のしくみが\\n指先ひとつ分　すぐそこにある\\nひとりじゃ触れない　明日のカタチ\\n一緒なら　触れられるから (hey!)\\n\\n[Chorus]\\nようこそ ジグジェイピー\\nいちばんそばで　動く味方\\n退屈なんて　アップデートして\\n君だけの今　ひらいていこう\\nようこそ ジグジェイピー\\n不安な気持ち　預けてみて\\nここから始まる　新しい日常\\n「おかえり」って返すソフトへ",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ",
+          "type": "gen",
+          "duration": 132.28,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:22:26.341Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 10
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそジグジェイピー",
+        "play_count": 0,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "dae17d63-8939-4fb4-8db1-fae51ccd9e83",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/dae17d63-8939-4fb4-8db1-fae51ccd9e83.mp3",
+        "image_url": "image/image_dae17d63-8939-4fb4-8db1-fae51ccd9e83.jpeg",
+        "image_large_url": "image_large/image_large_dae17d63-8939-4fb4-8db1-fae51ccd9e83.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Bouncy J-pop opener with bright synth arps, tight drum groove, and playful male vocals. First verse stays light and clipped; chorus widens with stacked harmonies and a subtly side-chained pad. Short bridge strips to claps and bass before a final hooky chorus tag.",
+          "prompt": "[Verse 1]\\n改札こえて　今日もログイン\\nポケットの中　小さな宇宙\\nタップひとつで　世界が近づく\\n名前を呼ぶように　ひらく画面\\n\\n[Chorus]\\nようこそ ジグジェイピー\\nいちばんそばで　動く味方\\n退屈なんて　アップデートして\\n君だけの今　ひらいていこう\\nようこそ ジグジェイピー\\n悩みごとさえ　データになる\\nここから始まる　新しい日常\\n「ただいま」って言えるソフトへ\\n\\n[Verse 2]\\n迷子のままの　フォルダの夢も\\nひとつずつほら　並び変えてく\\nため息さえも　ヒントに変えて\\n欲しかった答え　すぐ届くよ\\n\\n[Bridge]\\n遠く感じてた　未来のしくみが\\n指先ひとつ分　すぐそこにある\\nひとりじゃ触れない　明日のカタチ\\n一緒なら　触れられるから (hey!)\\n\\n[Chorus]\\nようこそ ジグジェイピー\\nいちばんそばで　動く味方\\n退屈なんて　アップデートして\\n君だけの今　ひらいていこう\\nようこそ ジグジェイピー\\n不安な気持ち　預けてみて\\nここから始まる　新しい日常\\n「おかえり」って返すソフトへ",
+          "gpt_description_prompt": "ようこそ、利用者に最も近いソフトウェアを提供する、ジグジェイピーへ",
+          "type": "gen",
+          "duration": 115.76,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:22:26.341Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, synth-pop",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 11
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそ、ジグジェイピーへ",
+        "play_count": 1,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "26db0c59-f631-47fd-b443-de449386e13f",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/26db0c59-f631-47fd-b443-de449386e13f.mp3",
+        "image_url": "image/image_26db0c59-f631-47fd-b443-de449386e13f.jpeg",
+        "image_large_url": "image_large/image_large_26db0c59-f631-47fd-b443-de449386e13f.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Bright J-pop bounce with tight rhythm guitar, shiny synth leads, and a snappy four-on-the-floor groove. Female vocals upfront, stacked harmonies lifting the hook; pre-chorus strips to claps and bass before the chorus bursts open with wide pads and octave doubles. Short bridge adds half-time drums and filtered vocal chops before a final, triumphant chorus.",
+          "prompt": "[Verse 1]\\n改札抜けたら　空気がちょっと違う\\nポスターだらけの　壁が笑ってる\\n初めて来たはずなのに　既視感(デジャヴ)みたいで\\n胸のどこかが　「おかえり」って鳴る\\n\\n[Pre-Chorus]\\n不安も期待も　ごちゃまぜのバッグ\\n肩にかけ直して　深呼吸一回\\n見上げたフロアの　光の渦へ\\n飛び込む準備は　もうできてる\\n\\n[Chorus]\\nようこそ、ジグジェイピーへ\\n迷ってきた君の席はここ\\nつまずいた日々も　ぜんぶ持ってきて\\n笑い話に変えてしまおう\\nようこそ、ジグジェイピーへ\\n名前なんて今は聞かないまま\\n同じリズムで　手と手叩けば\\n知らない誰かが　味方になる\\n\\n[Verse 2]\\nガチャガチャ鳴ってる　フロアの片隅で\\n誰かの失敗　誰かの大成功\\nきらきら完璧な軌道よりも\\n転びながら描く線が好き\\n\\n[Pre-Chorus]\\nうまくやらなきゃ　そんな言い訳も\\nここじゃ邪魔だから　入り口に置いて\\n背中押すような　声が聴こえる\\n「好きで選んだろ？　なら進める」\\n\\n[Chorus]\\nようこそ、ジグジェイピーへ\\n迷ってきた君の席はここ\\nうまく笑えない　そんな日もきっと\\nこのざわめきが抱きしめてくれる\\nようこそ、ジグジェイピーへ\\nまだ何者でもない今だから\\n失敗マークも　勲章みたいに\\n胸のポケットに　そっと飾ろう\\n\\n[Bridge]\\nひとりきりだと　思っていた傷も\\nここに並べたら　色が変わる\\nバラバラなまま　重ねたピースが\\n気づけば未来の地図になる (ほら)\\n\\n[Chorus]\\nようこそ、ジグジェイピーへ\\n迷ってきた君の席はここ\\n昨日までの「ダメ」をぶち抜いて\\n新しい自分を試してみよう\\nようこそ、ジグジェイピーへ\\n合図なんて待たなくていいから\\n今、手を挙げて　「ここにいるよ」って\\n小さな声でも　聞こえてるよ",
+          "gpt_description_prompt": "ようこそ、ジグジェイピーへ",
+          "type": "gen",
+          "duration": 220.8,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:19:43.755Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, synth-pop, dance",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 1
+      },
+      "relative_index": 12
+    },
+    {
+      "clip": {
+        "status": "complete",
+        "title": "ようこそ、ジグジェイピーへ",
+        "play_count": 2,
+        "upvote_count": 0,
+        "allow_comments": true,
+        "id": "2694f8d1-354d-4f56-827c-58b943ae4773",
+        "entity_type": "song_schema",
+        "video_url": "",
+        "audio_url": "audio/2694f8d1-354d-4f56-827c-58b943ae4773.mp3",
+        "image_url": "image/image_2694f8d1-354d-4f56-827c-58b943ae4773.jpeg",
+        "image_large_url": "image_large/image_large_2694f8d1-354d-4f56-827c-58b943ae4773.jpeg",
+        "major_model_version": "v5",
+        "model_name": "chirp-crow",
+        "metadata": {
+          "tags": "Bright J-pop bounce with tight rhythm guitar, shiny synth leads, and a snappy four-on-the-floor groove. Female vocals upfront, stacked harmonies lifting the hook; pre-chorus strips to claps and bass before the chorus bursts open with wide pads and octave doubles. Short bridge adds half-time drums and filtered vocal chops before a final, triumphant chorus.",
+          "prompt": "[Verse 1]\\n改札抜けたら　空気がちょっと違う\\nポスターだらけの　壁が笑ってる\\n初めて来たはずなのに　既視感(デジャヴ)みたいで\\n胸のどこかが　「おかえり」って鳴る\\n\\n[Pre-Chorus]\\n不安も期待も　ごちゃまぜのバッグ\\n肩にかけ直して　深呼吸一回\\n見上げたフロアの　光の渦へ\\n飛び込む準備は　もうできてる\\n\\n[Chorus]\\nようこそ、ジグジェイピーへ\\n迷ってきた君の席はここ\\nつまずいた日々も　ぜんぶ持ってきて\\n笑い話に変えてしまおう\\nようこそ、ジグジェイピーへ\\n名前なんて今は聞かないまま\\n同じリズムで　手と手叩けば\\n知らない誰かが　味方になる\\n\\n[Verse 2]\\nガチャガチャ鳴ってる　フロアの片隅で\\n誰かの失敗　誰かの大成功\\nきらきら完璧な軌道よりも\\n転びながら描く線が好き\\n\\n[Pre-Chorus]\\nうまくやらなきゃ　そんな言い訳も\\nここじゃ邪魔だから　入り口に置いて\\n背中押すような　声が聴こえる\\n「好きで選んだろ？　なら進める」\\n\\n[Chorus]\\nようこそ、ジグジェイピーへ\\n迷ってきた君の席はここ\\nうまく笑えない　そんな日もきっと\\nこのざわめきが抱きしめてくれる\\nようこそ、ジグジェイピーへ\\nまだ何者でもない今だから\\n失敗マークも　勲章みたいに\\n胸のポケットに　そっと飾ろう\\n\\n[Bridge]\\nひとりきりだと　思っていた傷も\\nここに並べたら　色が変わる\\nバラバラなまま　重ねたピースが\\n気づけば未来の地図になる (ほら)\\n\\n[Chorus]\\nようこそ、ジグジェイピーへ\\n迷ってきた君の席はここ\\n昨日までの「ダメ」をぶち抜いて\\n新しい自分を試してみよう\\nようこそ、ジグジェイピーへ\\n合図なんて待たなくていいから\\n今、手を挙げて　「ここにいるよ」って\\n小さな声でも　聞こえてるよ",
+          "gpt_description_prompt": "ようこそ、ジグジェイピーへ",
+          "type": "gen",
+          "duration": 189.92,
+          "refund_credits": false,
+          "stream": true,
+          "make_instrumental": false,
+          "can_remix": true,
+          "is_remix": false,
+          "priority": 10,
+          "has_stem": false,
+          "uses_latest_model": true,
+          "model_badges": {
+            "songcard": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "0000004D",
+                "border_color": "00000000"
+              }
+            },
+            "songrow": {
+              "display_name": "v5",
+              "light": {
+                "text_color": "FD429C",
+                "background_color": "FD429C1A",
+                "border_color": "00000000"
+              },
+              "dark": {
+                "text_color": "FD429C",
+                "background_color": "FD429C40",
+                "border_color": "00000000"
+              }
+            }
+          },
+          "is_mumble": false
+        },
+        "is_liked": false,
+        "user_id": "ffb3a927-e203-4f3a-82d6-d90eb98b60ac",
+        "display_name": "Taisuke Fukuno",
+        "handle": "taisukefukuno858",
+        "is_handle_updated": true,
+        "avatar_image_url": "avatar_image/sAura3.jpg",
+        "is_trashed": false,
+        "is_hidden": false,
+        "created_at": "2026-03-22T04:19:43.755Z",
+        "is_public": false,
+        "explicit": false,
+        "comment_count": 0,
+        "flag_count": 0,
+        "display_tags": "J-pop, synth-pop, dance",
+        "is_contest_clip": false,
+        "has_hook": false,
+        "batch_index": 0
+      },
+      "relative_index": 13
+    }
+  ],
+  "image_url": "https://cdn2.suno.ai/image_2da27dbd-492a-464e-933c-db487d986a50.jpeg",
+  "num_total_results": 14,
+  "current_page": 1,
+  "is_owned": false,
+  "is_trashed": false,
+  "is_public": false,
+  "is_hidden": false,
+  "user_display_name": "Taisuke Fukuno",
+  "user_handle": "taisukefukuno858",
+  "user_avatar_image_url": "https://cdn1.suno.ai/sAura3.jpg",
+  "description": "",
+  "upvote_count": 0,
+  "dislike_count": 0,
+  "flag_count": 0,
+  "skip_count": 0,
+  "play_count": 0,
+  "song_count": 0,
+  "total_duration": 2753.88,
+  "is_discover_playlist": false,
+  "clipIds": [
+    "2da27dbd-492a-464e-933c-db487d986a50",
+    "82a027e6-d6be-44c8-be58-d2047f92868d",
+    "f5ba963b-8885-4269-a77e-62875b5d8ae7",
+    "ccab7e1c-787a-49f8-a812-bf7425c0827d",
+    "8a7a6cdb-4995-46fa-befb-519d60a2e48d",
+    "b41035af-f855-4254-9e0d-5ddcbe1dbeac",
+    "b61f6481-fb63-4c33-b5ef-5ddeb1a0fbb2",
+    "4c5f2564-4ff7-491d-b497-86e0a9b20782",
+    "68575847-cf43-4df7-abdc-8384afb4c6e6",
+    "bd26a163-a441-424b-b5bf-dd2c756db75c",
+    "ed510af7-bd1c-4d2c-9235-7a249640cc3a",
+    "dae17d63-8939-4fb4-8db1-fae51ccd9e83",
+    "26db0c59-f631-47fd-b443-de449386e13f",
+    "2694f8d1-354d-4f56-827c-58b943ae4773"
+  ]
+}
